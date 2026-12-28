@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.VoltLink" parent="android:Theme.DeviceDefault.NoActionBar" />
+
+    <dimen name="widget_corner_radius">22dp</dimen>
+    <dimen name="widget_inner_radius">14dp</dimen>
+
+    <style name="VoltLinkWidgetTheme">
+        <item name="android:windowBackground">@android:color/transparent</item>
+    </style>
+</resources>

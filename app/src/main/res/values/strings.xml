@@ -1,0 +1,112 @@
+<resources>
+    <string name="app_name">VoltLink</string>
+    <string name="widget_label">VoltLink Battery</string>
+    <string name="widget_description">Real-time battery levels for connected Bluetooth devices with low-battery warnings.</string>
+
+    <!-- Navigation -->
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_alerts">Alerts</string>
+    <string name="nav_widget">Widget</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_title">VoltLink</string>
+    <string name="dashboard_subtitle">Bluetooth Power Telemetry</string>
+    <string name="action_refresh">Refresh</string>
+    <string name="action_scan_now">Refresh Devices</string>
+    <string name="action_enable_bluetooth">Enable Bluetooth</string>
+    <string name="action_grant_permissions">Grant Permissions</string>
+    <string name="action_pin_widget">Add Widget</string>
+    <string name="action_back">Back</string>
+    <string name="filter_all">All</string>
+    <string name="filter_connected">Connected</string>
+    <string name="filter_low">Low Battery</string>
+    <string name="filter_cached">Cached</string>
+
+    <!-- Summary & Empty States -->
+    <string name="status_monitoring_live">Live Monitor Active</string>
+    <string name="status_monitoring_idle">Monitor Ready</string>
+    <string name="status_bt_off">Bluetooth Off</string>
+    <string name="status_bt_unsupported">Bluetooth Unavailable</string>
+    <string name="status_permission_needed">Permission Required</string>
+    <string name="summary_connected_count">%1$d connected</string>
+    <string name="summary_low_alert_count">%1$d low</string>
+    <string name="summary_lowest_label">Lowest</string>
+    <string name="summary_avg_label">Average</string>
+    <string name="empty_permission_title">Allow Nearby Devices</string>
+    <string name="empty_permission_body">VoltLink needs Bluetooth permission to read connected accessory battery levels and post low-battery alerts.</string>
+    <string name="empty_bt_off_title">Bluetooth is turned off</string>
+    <string name="empty_bt_off_body">Turn on Bluetooth to monitor real-time battery status across your headphones, earbuds, watches, and peripherals.</string>
+    <string name="empty_unsupported_title">No Bluetooth radio detected</string>
+    <string name="empty_unsupported_body">This device does not support Bluetooth hardware. You can still test low-battery notifications and preview the home screen widget.</string>
+    <string name="empty_no_devices_title">No battery reports yet</string>
+    <string name="empty_no_devices_body">Connect a paired Bluetooth accessory and tap Refresh. VoltLink monitors system battery broadcasts and BLE Battery Service automatically.</string>
+    <string name="empty_filter_title">No matching devices</string>
+    <string name="empty_filter_body">Try switching the filter to see all tracked Bluetooth accessories.</string>
+    <string name="battery_unknown">—</string>
+    <string name="battery_percent">%1$d%%</string>
+    <string name="banner_low_battery_single">%1$s is at %2$d%% battery. Charge soon.</string>
+    <string name="banner_low_battery_multi">%1$d connected devices are below %2$d%% battery.</string>
+
+    <!-- Alerts -->
+    <string name="alerts_title">Low-Battery Alerts</string>
+    <string name="alerts_subtitle">Threshold &amp; Notification Center</string>
+    <string name="alerts_enable_title">Low-Battery Notifications</string>
+    <string name="alerts_enable_desc">Alert immediately when any connected device drops below the threshold</string>
+    <string name="alerts_threshold_title">Alert Threshold</string>
+    <string name="alerts_threshold_desc">Notify when battery level falls below %1$d%%</string>
+    <string name="alerts_cooldown_title">Re-alert Cooldown</string>
+    <string name="alerts_sound_title">Alert Sound</string>
+    <string name="alerts_vibration_title">Vibration</string>
+    <string name="alerts_service_title">Background Live Monitor</string>
+    <string name="alerts_service_desc">Keep a quiet persistent notification to track real-time Bluetooth battery drops in the background</string>
+    <string name="alerts_test_button">Send Test Alert</string>
+    <string name="alerts_test_sent">Test notification dispatched</string>
+    <string name="alerts_history_title">Alert Log</string>
+    <string name="alerts_clear_all">Clear All</string>
+    <string name="alerts_empty_title">No alerts triggered</string>
+    <string name="alerts_empty_body">When a connected Bluetooth device drops below %1$d%%, the alert will be logged here and pushed to your notification shade.</string>
+    <string name="notif_channel_low_battery_name">Low Battery Alerts</string>
+    <string name="notif_channel_low_battery_desc">High-priority alerts when a connected Bluetooth accessory drops below your threshold.</string>
+    <string name="notif_channel_monitor_name">Live Battery Monitor</string>
+    <string name="notif_channel_monitor_desc">Ongoing status notification while live Bluetooth battery monitoring is enabled.</string>
+    <string name="notif_low_title">Low Bluetooth Battery: %1$s</string>
+    <string name="notif_low_body">%1$s is down to %2$d%% (below %3$d%% threshold). Plug in to charge.</string>
+    <string name="notif_monitor_title">VoltLink monitoring active</string>
+    <string name="notif_monitor_body_empty">Listening for connected Bluetooth battery updates</string>
+    <string name="notif_monitor_body_count">Tracking %1$d connected · Lowest: %2$s</string>
+    <string name="notif_permission_banner">Enable notification permission so low-battery alerts can appear on your lock screen and shade.</string>
+    <string name="enable_notifications">Enable Notifications</string>
+
+    <!-- Device Detail -->
+    <string name="detail_title">Device Telemetry</string>
+    <string name="detail_history_title">Battery Drain History</string>
+    <string name="detail_history_empty">More readings will appear here as battery levels update.</string>
+    <string name="detail_alert_override">Notify for this device</string>
+    <string name="detail_alert_override_desc">Receive low-battery notifications when below %1$d%%</string>
+    <string name="detail_custom_threshold">Custom Threshold</string>
+    <string name="detail_use_global">Using global threshold (%1$d%%)</string>
+    <string name="detail_remove_device">Remove from History</string>
+    <string name="detail_source_label">Reading Source</string>
+    <string name="detail_address_label">Hardware Address</string>
+    <string name="detail_type_label">Device Category</string>
+    <string name="detail_bond_label">Pairing Status</string>
+    <string name="detail_updated_label">Last Updated</string>
+
+    <!-- Widget Screen -->
+    <string name="widget_screen_title">Home Screen Widget</string>
+    <string name="widget_screen_subtitle">Live glanceable battery widget</string>
+    <string name="widget_theme_label">Widget Appearance</string>
+    <string name="widget_theme_auto">Auto</string>
+    <string name="widget_theme_dark">Dark</string>
+    <string name="widget_theme_light">Light</string>
+    <string name="widget_add_button">Add to Home Screen</string>
+    <string name="widget_refresh_button">Push Update to Widget</string>
+    <string name="widget_pin_requested">Widget prompt opened</string>
+    <string name="widget_pin_unavailable">Long-press your home screen, tap Widgets, then drag VoltLink Battery.</string>
+    <string name="widget_refreshed">Home screen widgets updated</string>
+    <string name="widget_manual_steps">1. Long-press an empty space on your home screen.\n2. Tap Widgets and find VoltLink.\n3. Drag the resizable VoltLink Battery widget onto your screen.</string>
+    <string name="widget_empty_text">No connected devices</string>
+    <string name="widget_empty_sub">Tap to open VoltLink</string>
+    <string name="widget_updated_prefix">Updated %1$s</string>
+    <string name="widget_low_badge">LOW</string>
+</resources>

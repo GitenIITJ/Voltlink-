@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="volt_obsidian">#0B0F14</color>
+    <color name="volt_navy_surface">#121821</color>
+    <color name="volt_navy_elevated">#1A2330</color>
+    <color name="volt_cyan">#00D1B2</color>
+    <color name="volt_cyan_dim">#00A88F</color>
+    <color name="volt_amber">#FFB020</color>
+    <color name="volt_coral">#FF4D4F</color>
+    <color name="volt_porcelain">#F4F7FA</color>
+    <color name="volt_white">#FFFFFF</color>
+    <color name="volt_slate_text">#0F172A</color>
+    <color name="volt_slate_muted">#64748B</color>
+    <color name="volt_dark_text">#EEF2F6</color>
+    <color name="volt_dark_muted">#94A3B8</color>
+    <color name="volt_border_light">#DCE4ED</color>
+    <color name="volt_border_dark">#243142</color>
+    <color name="volt_track_light">#E2E8F0</color>
+    <color name="volt_track_dark">#1F2B3A</color>
+</resources>
